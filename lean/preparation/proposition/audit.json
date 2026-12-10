@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The admitted range includes n = 2, d = 2 and all larger n,d. The zero-dimensional Hilbert space, zero operators and infinite-dimensional Hilbert spaces are allowed. The excluded cases n = 1 or d = 1 are outside Conjecture 4.5.",
+      "clause": "parameters-and-carrier",
+      "conclusion": "Under precisely these hypotheses the target requires equality of kernel submodules for the same tuple, in the same direction as the original displayed identity.",
+      "definitions": "A complex Hilbert space is encoded by a complex inner product space with a complete normed additive group structure. Continuous complex-linear endomorphisms encode bounded operators and IsSelfAdjoint gives the hermitian condition.",
+      "dependencies": "The finite index type, Hilbert-space classes, continuous linear maps and IsSelfAdjoint are Mathlib notions. The frozen target imports Mathlib alone and introduces no extra operator hypothesis.",
+      "hypotheses": "The two inclusive lower bounds, complex Hilbert space completeness and individual self-adjointness are the only mathematical hypotheses. There is no dimension, commutation or invertibility assumption.",
+      "nonvacuity": "Take n = d = 2, H = ℂ with its usual Hilbert structure and X_i equal to the identity operator or all zero. These instantiate every quantified carrier and assumption.",
+      "quantifiers": "Conjecture 4.5 begins with n,d ≥ 2 and quantifies over every tuple on a Hilbert space. The target universally quantifies over n,d, the space H with its instances, and every Fin n indexed tuple X.",
+      "scope_and_credit": "Garcia and Volčič state the general kernel conjecture in §4, p. 11. Example 4.4 establishes Eq. (13) for symmetric matrix pairs; the archived TrureTuring claim is the full bounded complex Hilbert-space statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A letter absent from a word contributes 0! = 1. A pure word has weight 1. All words have positive length at k = 2*d, so the zero tuple causes each evaluated word to vanish.",
+      "clause": "ordered-word-and-multiplicity-weight",
+      "conclusion": "The formula for H_k is exactly the fully symmetrized lift σ(h_k) from Eq. (3), evaluated in the operator algebra. The real rational weights viewed in ℂ act by scalar multiplication.",
+      "definitions": "The fibre of abelianization with multiplicities m_i has size k! divided by the product of m_i!. The target coefficient is their reciprocal and wordEval multiplies List.ofFn of the letters in increasing position order.",
+      "dependencies": "The definitions use Mathlib finite sums and products, Nat.factorial, Multiset.count and List.prod. Each of the three target definitions is present in the frozen Target.lean.",
+      "hypotheses": "For the theorem k is instantiated as 2*d with d ≥ 2, and operator multiplication belongs to the algebra of continuous complex-linear endomorphisms. The word definition requires no commutativity.",
+      "nonvacuity": "At n = 2 and k = 4 the words with two copies of each letter have coefficient 2!2!/4! = 1/6, while pure words have coefficient 1, matching the paper’s explicit H4 example.",
+      "quantifiers": "The sum ranges over every function Fin k → Fin n, which enumerates each ordered length-k word exactly once. The product in the numerator ranges over every letter i : Fin n.",
+      "scope_and_credit": "The polynomial definition and weights belong to Garcia and Volčič, p. 2, Eqs. (2)–(3). The target explicitly evaluates this polynomial and retains its noncommutative order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For n = d = 2, A = 3 and B = 5, yielding 5/12 in the even branch, in agreement with Example 4.4. Odd d starts at d = 3 in the conjecture and uses A+1.",
+      "clause": "sharp-coefficient",
+      "conclusion": "The value of mu is the sharp coefficient from Theorem 1.1(ii) and Proposition 3.3. Its real value is embedded into the complex scalars for evaluation of the residual operator.",
+      "definitions": "Nat.choose (n-1+d) d and Nat.choose (n-1+2*d) (2*d) encode A and B. The odd branch divides B by A(A+1); the even branch divides B by A(A+n-1), in ℝ.",
+      "dependencies": "The frozen definition calculates the binomial coefficients, parity and real quotient using Mathlib. No independent sharpness axiom or assumption about the tuple is used by the target.",
+      "hypotheses": "For n,d ≥ 2 the natural subtraction n-1 is ordinary predecessor and both binomial coefficients are positive. The denominator is positive for either parity, and no extra restriction on parity is imposed.",
+      "nonvacuity": "Both parity cases have valid inputs, such as (n,d) = (2,2) and (2,3). The coefficient is therefore a genuine parameter-dependent constant for all admitted values.",
+      "quantifiers": "Both binomial coefficients and the parity distinction are evaluated for the universally bound n,d. The n = 1 branch is defined in Lean but unreachable when the target assumptions 2 ≤ n hold.",
+      "scope_and_credit": "Theorem 1.1(ii), pp. 2–3, and Proposition 3.3, pp. 8–9, establish the sharp lower bound in the original paper. Conjecture 4.5 asks for its residual kernel.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If all X_i vanish, both kernels are the whole space. Tuples may have a nontrivial common kernel, and the proposition must still enforce equality. The case n = d = 2 includes the matrix setting of Eq. (13).",
+      "clause": "residual-and-kernel-equality",
+      "conclusion": "The equality of LinearMap.ker of the residual with the indexed infimum of all LinearMap.ker (X i) is the equality in Conjecture 4.5, including the forward and reverse inclusions.",
+      "definitions": "The target residual subtracts mu n d times the sum of X i raised to 2*d from nchs n (2*d) X. LinearMap.ker of the underlying linear map represents the set of vectors sent to zero.",
+      "dependencies": "The residual and coefficient are explicitly defined in the frozen target. The proposed solution cites GVHunter.result at the pinned TrureTuring revision, and its GVHunter.claim has the identical quantified equality with the upstream residual.",
+      "hypotheses": "The hypotheses used in wishpool_target_prop are exactly the integer lower bounds, Hilbert space structure and self-adjointness already reviewed. Positivity or strictness is not an additional premise.",
+      "nonvacuity": "With a nonzero complex Hilbert space and the identity tuple the common kernel is zero. With the all-zero tuple it is all of H, so the right side can distinguish genuinely different tuples.",
+      "quantifiers": "The residual is defined for the same X and n,d previously bound. The right side is the infimum over every i : Fin n and equality of submodules requires the equivalence of membership for every vector.",
+      "scope_and_credit": "The authors formulate Conjecture 4.5 on p. 11. The later upstream proof is credited to TrureTuring at the fixed declaration. The equality-at-zero and tuple-dependent finite-dimensional improvement on p. 12 are consequences of this conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "76fd0f38f7403851869e72e916eec0c6d6df8e42883f1e578db05d6f5a337f27",
+  "repository": "lean4human/L4H-20261210-015049-962D-GarciaVolcicNCHunterKernelRigidity",
+  "reviewer_operation": "site-review-JvltGswr6DhvqJTw_UZYfzWwKgcHd0d4B_XxUqzv8mw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I read arXiv:2503.12376v2, Eqs. (2)–(3) on p. 2, the sharp coefficient in Theorem 1.1(ii), pp. 2–3, Proposition 3.3, pp. 8–9, and the exact conjecture on p. 11. The recovered README and Target cover the complete conjecture: its two integer bounds and all bounded self-adjoint tuples on a complex Hilbert space, the fully symmetrized polynomial and parity coefficient, and the equality of the sharp residual kernel and common kernel. Both languages agree with these mathematical clauses. The original source states two consequences on p. 12 and separately poses Conjecture 4.6; neither adds an assumption or conclusion to Conjecture 4.5 itself.",
+  "source_digest": "0fca97b5ffe4369446612520a2312cb20de5b1050a8c94528a1e3edeb8160582",
+  "target_id": "proposition"
+}
