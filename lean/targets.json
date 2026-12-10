@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-015049-962D-GarciaVolcicNCHunterKernelRigidity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n,d\\ge 2$ be integers and let $X_1,\\ldots,X_n$ be bounded self-adjoint operators on a complex Hilbert space. For a word $w=(w_1,\\ldots,w_k)$ on $\\{1,\\ldots,n\\}$, let $m_i(w)$ be the number of occurrences of $i$ in $w$. The noncommutative complete homogeneous symmetric polynomial evaluated at the tuple is\n\n$$\nH_k(X_1,\\ldots,X_n)=\\sum_{w\\in\\{1,\\ldots,n\\}^k}\n  \\frac{\\prod_{i=1}^n m_i(w)!}{k!}\\,X_{w_1}\\cdots X_{w_k}.\n$$\n\nFor these \\(n,d\\), the sharp constant in the paper’s lower bound is given by the following formula.\n\n$$\nA=\\binom{n-1+d}{d},\\qquad B=\\binom{n-1+2d}{2d},\\qquad\n\\mu_{n,d}=\\begin{cases}\n\\displaystyle\\frac{B}{A(A+1)} & d\\text{ odd},\\\\[4pt]\n\\displaystyle\\frac{B}{A(A+n-1)} & d\\text{ even}.\n\\end{cases}\n$$\n\nGarcia and Volčič conjecture that every such tuple satisfies the kernel identity\n\n$$\n\\ker\\!\\left(H_{2d}(X_1,\\ldots,X_n)-\\mu_{n,d}\\sum_{i=1}^n X_i^{2d}\\right)\n=\\bigcap_{i=1}^n\\ker X_i.\n$$",
+          "title": "Garcia–Volčič Conjecture 4.5 on the kernel at the sharp noncommutative Hunter bound",
+          "value": "The identity characterizes exactly the vectors on which the sharp lower bound is attained. It also implies that equality of the two operators forces every member of the tuple to vanish."
+        },
+        "zh": {
+          "statement": "设 $n,d\\ge 2$ 为整数，$X_1,\\ldots,X_n$ 为同一复 Hilbert 空间上的有界自伴算子。对字母表 $\\{1,\\ldots,n\\}$ 上的词 $w=(w_1,\\ldots,w_k)$，记 $m_i(w)$ 为字母 $i$ 在 $w$ 中的出现次数。非交换完全齐次对称多项式在该算子组上的值为\n\n$$\nH_k(X_1,\\ldots,X_n)=\\sum_{w\\in\\{1,\\ldots,n\\}^k}\n  \\frac{\\prod_{i=1}^n m_i(w)!}{k!}\\,X_{w_1}\\cdots X_{w_k}.\n$$\n\n在上述 \\(n,d\\) 的范围内，论文下界中的尖锐常数由下式给出。\n\n$$\nA=\\binom{n-1+d}{d},\\qquad B=\\binom{n-1+2d}{2d},\\qquad\n\\mu_{n,d}=\\begin{cases}\n\\displaystyle\\frac{B}{A(A+1)} & d\\text{ 为奇数},\\\\[4pt]\n\\displaystyle\\frac{B}{A(A+n-1)} & d\\text{ 为偶数}.\n\\end{cases}\n$$\n\nGarcia 与 Volčič 猜想，每个这样的算子组都满足以下核等式。\n\n$$\n\\ker\\!\\left(H_{2d}(X_1,\\ldots,X_n)-\\mu_{n,d}\\sum_{i=1}^n X_i^{2d}\\right)\n=\\bigcap_{i=1}^n\\ker X_i.\n$$",
+          "title": "Garcia–Volčič 关于非交换 Hunter 不等式在尖锐下界处的核的猜想 4.5",
+          "value": "该等式刻画了尖锐下界取等的全部向量，并推出两个算子相等时，算子组中的每个算子都为零。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Stephan Ramon Garcia",
+          "Jurij Volčič"
+        ],
+        "locator": "§4, Conjecture 4.5, p. 11, immediately after Example 4.4.",
+        "path": "README.md",
+        "prior_credit": "Garcia and Volčič posed Conjecture 4.5 and gave the kernel argument for symmetric matrix pairs at n = d = 2 in Example 4.4. The fixed TrureTuring declaration GVHunter.result proves the full bounded complex Hilbert-space kernel identity.",
+        "revision": "111385f83778eaceda455dedbea945596e38642c",
+        "sha256": "0fca97b5ffe4369446612520a2312cb20de5b1050a8c94528a1e3edeb8160582"
+      },
+      "state": "preparing",
+      "target_digest": "786dd1cd69963855b127def6d273d33b136949ca54bfae5e1544e0ccbdf439e8"
+    }
+  }
 }
