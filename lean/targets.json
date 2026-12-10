@@ -24,6 +24,30 @@
           "value": "该等式刻画了尖锐下界取等的全部向量，并推出两个算子相等时，算子组中的每个算子都为零。"
         }
       },
+      "review": {
+        "boundary_cases": "Both parity branches are present and n=d=2 yields μ=5/12. Zero spaces and tuples, nontrivial common kernels, and infinite-dimensional spaces are included. The n=1 coefficient branch is unused by the conjecture.",
+        "correspondence": {
+          "conclusion": "The source and target both require the kernel of H_{2d}(X) minus μ times the sum of 2d powers to equal the intersection of all individual kernels. Equality of kernel submodules preserves both inclusions.",
+          "correspondence": "Each source clause is an exact substring of the recovered README and each associated Lean fragment is an exact substring of the recovered Target. The actual decoded publication response matches the English frozen original statement and assumptions, the Chinese translation and the candidate Target.",
+          "definitions": "Equation (2) counts abelianization fibres, giving coefficient ∏ m_i(w)! / k! for Eq. (3). Theorem 1.1(ii) and Proposition 3.3 give the parity-dependent sharp coefficient. These definitions match wordEval, coefficient, nchs and mu in Target.lean.",
+          "hypotheses": "Both decoded language versions and the frozen manuscript specify the parameter bounds and bounded self-adjoint operators on a complex Hilbert space. The target expresses these assumptions with natural parameters, complete complex inner product space and continuous linear endomorphisms.",
+          "reviewer": "site-review-JvltGswr6DhvqJTw_UZYfzWwKgcHd0d4B_XxUqzv8mw",
+          "scope": "The registration is the original general open conjecture for bounded complex Hilbert-space operators. The two consequences on p. 12 have their stated dependence on Conjecture 4.5, and Conjecture 4.6 is a separately posed open question.",
+          "source_statement": "The fixed arXiv version states Conjecture 4.5 in §4, p. 11, with n,d ≥ 2 and all hermitian operator tuples on a Hilbert space. It asks for equality of the sharp residual kernel with the common operator kernel."
+        },
+        "dependencies": "Frozen Target.lean imports Mathlib alone and defines its word evaluation, multiplicity weights, polynomial, sharp coefficient and residual. The proposed proof invokes the separately pinned GVHunter.result declaration through definition-identification lemmas.",
+        "domains": "The integers n,d ≥ 2 correspond to natural numbers with those bounds. Fin n and Fin k encode the alphabet and word positions. Mathlib continuous complex-linear self-maps on a complete complex inner product space encode the usual bounded Hilbert-space operators.",
+        "evidence": {
+          "audit_sha256": "566082860e67875dd6b4f12944dc837eaf743ec3e4aec44b4d2d78937e1747be",
+          "owner_pull_request": 1,
+          "proposal_sha256": "76fd0f38f7403851869e72e916eec0c6d6df8e42883f1e578db05d6f5a337f27"
+        },
+        "nonvacuity": "For n=d=2 and H=ℂ, both the identity tuple and the zero tuple fulfill every assumption. The common kernels differ, so the equality meaningfully constrains the residual; odd d is also admitted.",
+        "preparer": "site-publication-111385f83778eaceda455dedbea945596e38642c",
+        "reviewer": "site-review-JvltGswr6DhvqJTw_UZYfzWwKgcHd0d4B_XxUqzv8mw",
+        "source_sha256": "0fca97b5ffe4369446612520a2312cb20de5b1050a8c94528a1e3edeb8160582",
+        "target_digest": "786dd1cd69963855b127def6d273d33b136949ca54bfae5e1544e0ccbdf439e8"
+      },
       "source": {
         "authors": [
           "Stephan Ramon Garcia",
@@ -35,7 +59,7 @@
         "revision": "111385f83778eaceda455dedbea945596e38642c",
         "sha256": "0fca97b5ffe4369446612520a2312cb20de5b1050a8c94528a1e3edeb8160582"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "786dd1cd69963855b127def6d273d33b136949ca54bfae5e1544e0ccbdf439e8"
     }
   }
